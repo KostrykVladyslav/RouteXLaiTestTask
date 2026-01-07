@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug:*)",
+      "Bash(./gradlew :composeApp:assembleDebug:*)",
+      "Bash(cat:*)",
+      "Bash(keytool:*)",
+      "Bash(git -C /Users/vladyslavkostryk/AndroidStudioProjects/RouteXLaiTestTask log --oneline -5)",
+      "Bash(git -C /Users/vladyslavkostryk/AndroidStudioProjects/RouteXLaiTestTask status --short)",
+      "Bash(./gradlew composeApp:assembleDebug:*)",
+      "Bash(/usr/libexec/java_home:*)",
+      "Bash(echo:*)",
+      "Bash(\"$JAVA_HOME/bin/java\" -version)",
+      "Bash(./gradlew :composeApp:embedAndSignAppleFrameworkForXcode:*)",
+      "Bash(./gradlew clean:*)",
+      "WebSearch",
+      "Bash(./gradlew:*)"
+    ]
+  }
+}

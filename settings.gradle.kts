@@ -30,6 +30,6 @@ dependencyResolutionManagement {
 
 include(":composeApp")
 include(":core")
-include(":feature")
 include(":domain")
 include(":data")
+include(":feature:map")

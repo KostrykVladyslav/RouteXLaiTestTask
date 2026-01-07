@@ -1,3 +1,7 @@
+// Include local configuration if it exists (Config.local.xcconfig)
+// This file should contain your Google Maps API key
+#include? "Config.local.xcconfig"
+
 TEAM_ID=
 
 PRODUCT_NAME=RouteXLaiTestTask
@@ -5,3 +9,6 @@ PRODUCT_BUNDLE_IDENTIFIER=com.example.routexlaitesttask.RouteXLaiTestTask$(TEAM_
 
 CURRENT_PROJECT_VERSION=1
 MARKETING_VERSION=1.0
+
+// Set JAVA_HOME for Gradle builds
+JAVA_HOME=/Applications/Android Studio.app/Contents/jbr/Contents/Home
